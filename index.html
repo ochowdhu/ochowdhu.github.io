@@ -5,644 +5,11 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Omar Haider Chowdhury - SUNY Empire Innovation Scholar and Associate Professor of Computer Science at Stony Brook University. Research in computer security, privacy, and formal verification.">
     <title>Omar Chowdhury - Stony Brook University</title>
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
-    <style>
-        :root {
-            --color-primary: #990000;
-            --color-secondary: #003366;
-            --color-text: #2c2c2c;
-            --color-text-light: #666;
-            --color-bg: #ffffff;
-            --color-bg-alt: #f8f9fa;
-            --color-border: #e0e0e0;
-            --spacing-unit: 1rem;
-        }
-
-        /* Skip to main content link for accessibility */
-        .skip-link {
-            position: absolute;
-            top: -40px;
-            left: 0;
-            background: var(--color-primary);
-            color: white;
-            padding: 8px;
-            text-decoration: none;
-            z-index: 100;
-        }
-
-        .skip-link:focus {
-            top: 0;
-        }
-
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        html {
-            scroll-behavior: smooth;
-        }
-
-        body {
-            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif;
-            color: var(--color-text);
-            line-height: 1.6;
-            background: var(--color-bg);
-        }
-
-        /* Navigation */
-        nav {
-            position: fixed;
-            top: 0;
-            left: 0;
-            right: 0;
-            background: rgba(255, 255, 255, 0.98);
-            backdrop-filter: blur(10px);
-            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
-            z-index: 1000;
-            border-bottom: 1px solid var(--color-border);
-        }
-
-        nav .container {
-            max-width: 1200px;
-            margin: 0 auto;
-            padding: 0 2rem;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            height: 70px;
-        }
-
-        nav .logo {
-            font-family: 'Playfair Display', serif;
-            font-size: 1.3rem;
-            font-weight: 700;
-            color: var(--color-primary);
-        }
-
-        nav ul {
-            display: flex;
-            gap: 2.5rem;
-            list-style: none;
-        }
-
-        nav a {
-            text-decoration: none;
-            color: var(--color-text);
-            font-weight: 400;
-            font-size: 0.95rem;
-            transition: color 0.3s ease;
-            position: relative;
-        }
-
-        nav a:hover {
-            color: var(--color-primary);
-        }
-
-        nav a:focus {
-            outline: 2px solid var(--color-primary);
-            outline-offset: 4px;
-        }
-
-        nav a::after {
-            content: '';
-            position: absolute;
-            bottom: -5px;
-            left: 0;
-            width: 0;
-            height: 2px;
-            background: var(--color-primary);
-            transition: width 0.3s ease;
-        }
-
-        nav a:hover::after,
-        nav a.active::after {
-            width: 100%;
-        }
-
-        /* Hero Section */
-        .hero {
-            margin-top: 70px;
-            padding: 6rem 2rem;
-            background: linear-gradient(135deg, #f8f9fa 0%, #ffffff 100%);
-            border-bottom: 1px solid var(--color-border);
-        }
-
-        .hero .container {
-            max-width: 1200px;
-            margin: 0 auto;
-            display: grid;
-            grid-template-columns: 1fr 200px;
-            gap: 4rem;
-            align-items: center;
-        }
-
-        .hero-content h1 {
-            font-family: 'Playfair Display', serif;
-            font-size: 3.5rem;
-            font-weight: 800;
-            color: var(--color-text);
-            margin-bottom: 0.5rem;
-            line-height: 1.2;
-        }
-
-        .hero-content .title {
-            font-size: 1.1rem;
-            color: var(--color-text-light);
-            margin-bottom: 0.5rem;
-        }
-
-        .hero-content .affiliation {
-            font-size: 1.1rem;
-            color: var(--color-secondary);
-            font-weight: 600;
-            margin-bottom: 1.5rem;
-        }
-
-        .hero-content .contact {
-            color: var(--color-text-light);
-            font-size: 0.95rem;
-            line-height: 1.8;
-        }
-
-        .hero-content .contact strong {
-            color: var(--color-text);
-            font-weight: 600;
-        }
-
-        .hero-content .contact a {
-            color: var(--color-secondary);
-            text-decoration: none;
-        }
-
-        .hero-content .contact a:hover {
-            text-decoration: underline;
-        }
-
-        .hero-image {
-            width: 200px;
-            height: 200px;
-            border-radius: 50%;
-            overflow: hidden;
-            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
-            border: 4px solid white;
-        }
-
-        .hero-image img {
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-        }
-
-        /* Section Styles */
-        section {
-            padding: 5rem 2rem;
-            border-bottom: 1px solid var(--color-border);
-        }
-
-        section:nth-child(even) {
-            background: var(--color-bg-alt);
-        }
-
-        section .container {
-            max-width: 1200px;
-            margin: 0 auto;
-        }
-
-        h2 {
-            font-family: 'Playfair Display', serif;
-            font-size: 2.5rem;
-            font-weight: 700;
-            color: var(--color-primary);
-            margin-bottom: 2rem;
-            position: relative;
-            padding-bottom: 1rem;
-        }
-
-        h2::after {
-            content: '';
-            position: absolute;
-            bottom: 0;
-            left: 0;
-            width: 60px;
-            height: 3px;
-            background: var(--color-primary);
-        }
-
-        h3 {
-            font-family: 'Playfair Display', serif;
-            font-size: 1.5rem;
-            font-weight: 600;
-            color: var(--color-secondary);
-            margin-top: 2rem;
-            margin-bottom: 1rem;
-        }
-
-        p {
-            margin-bottom: 1rem;
-            text-align: justify;
-        }
-
-        ul.plain-list {
-            list-style: none;
-            padding: 0;
-        }
-
-        ul.plain-list li {
-            margin-bottom: 0.5rem;
-            padding-left: 1.5rem;
-            position: relative;
-        }
-
-        ul.plain-list li::before {
-            content: '▸';
-            position: absolute;
-            left: 0;
-            color: var(--color-primary);
-        }
-
-        /* Students Grid */
-        .students-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
-            gap: 2rem;
-            margin-top: 2rem;
-        }
-
-        .student-card {
-            text-align: center;
-            padding: 1.5rem;
-            background: white;
-            border-radius: 8px;
-            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
-            transition: transform 0.3s ease, box-shadow 0.3s ease;
-        }
-
-        .student-card:hover {
-            transform: translateY(-5px);
-            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
-        }
-
-        .student-photo {
-            width: 120px;
-            height: 120px;
-            border-radius: 50%;
-            margin: 0 auto 1rem;
-            background: linear-gradient(135deg, #f0f0f0 0%, #e0e0e0 100%);
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 3rem;
-            color: #999;
-            overflow: hidden;
-        }
-
-        .student-photo img {
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-        }
-
-        .student-name {
-            font-weight: 600;
-            color: var(--color-text);
-            margin-bottom: 0.5rem;
-            font-size: 1.1rem;
-        }
-
-        .student-status {
-            color: var(--color-text-light);
-            font-size: 0.9rem;
-        }
-
-        /* Teaching Links */
-        .teaching-list {
-            list-style: none;
-            padding: 0;
-            display: grid;
-            gap: 1rem;
-            margin-top: 2rem;
-        }
-
-        .teaching-list li {
-            padding: 1.5rem;
-            background: white;
-            border-left: 4px solid var(--color-secondary);
-            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
-            transition: all 0.3s ease;
-        }
-
-        .teaching-list li:hover {
-            transform: translateX(5px);
-            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
-        }
-
-        .teaching-list a {
-            text-decoration: none;
-            color: var(--color-secondary);
-            font-weight: 600;
-            font-size: 1.1rem;
-        }
-
-        .teaching-list a:focus {
-            outline: 2px solid var(--color-primary);
-            outline-offset: 2px;
-        }
-
-        .teaching-list .term {
-            color: var(--color-text-light);
-            font-size: 0.9rem;
-            margin-top: 0.25rem;
-        }
-
-        /* Publications Integration */
-        #publications .container {
-            padding: 0;
-        }
-
-        /* Announcements */
-        .announcement-box {
-            background: #f0f4f8;
-            border-left: 4px solid var(--color-secondary);
-            padding: 1.5rem;
-            margin-bottom: 1rem;
-            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
-        }
-
-        .announcement-box strong {
-            color: var(--color-secondary);
-        }
-
-        .announcement-box a {
-            color: var(--color-secondary);
-            text-decoration: underline;
-        }
-
-        .announcement-box a:hover {
-            color: var(--color-primary);
-        }
-
-        /* Footer */
-        footer {
-            background: var(--color-text);
-            color: white;
-            text-align: center;
-            padding: 2rem;
-        }
-
-        footer p {
-            margin: 0;
-            text-align: center;
-        }
-
-        /* Responsive */
-        @media (max-width: 768px) {
-            nav ul {
-                gap: 1rem;
-                font-size: 0.85rem;
-            }
-
-            .hero .container {
-                grid-template-columns: 1fr;
-                text-align: center;
-            }
-
-            .hero-image {
-                margin: 0 auto;
-            }
-
-            .hero-content h1 {
-                font-size: 2.5rem;
-            }
-
-            h2 {
-                font-size: 2rem;
-            }
-
-            .students-grid {
-                grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
-            }
-        }
-
-        /* Smooth scroll offset for fixed nav */
-        section {
-            scroll-margin-top: 80px;
-        }
-
-        /* CVEs & Vulnerability Disclosures Section */
-        .cve-intro {
-            margin-bottom: 2rem;
-        }
-
-        .cve-subsection-title {
-            font-family: 'Playfair Display', serif;
-            font-size: 1.4rem;
-            font-weight: 600;
-            color: var(--color-secondary);
-            margin-top: 2.5rem;
-            margin-bottom: 1.25rem;
-            padding-bottom: 0.5rem;
-            border-bottom: 2px solid var(--color-border);
-        }
-
-        .cve-group {
-            margin-bottom: 2rem;
-            border-radius: 4px;
-            overflow: hidden;
-            box-shadow: 0 2px 8px rgba(0,0,0,0.06);
-        }
-
-        .cve-group-header {
-            background: var(--color-secondary);
-            color: white;
-            padding: 0.85rem 1.25rem;
-            font-family: 'Inter', sans-serif;
-            font-size: 1rem;
-            font-weight: 600;
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            flex-wrap: wrap;
-            gap: 0.5rem;
-        }
-
-        .cve-group-header.indirect {
-            background: #1e4976;  /* ~6:1 against white text */
-        }
-
-        .cve-group-paper-ref {
-            font-size: 0.8rem;
-            font-weight: 400;
-            opacity: 0.85;
-            font-style: italic;
-        }
-
-        .cve-entry {
-            display: flex;
-            align-items: center;
-            gap: 1rem;
-            padding: 0.85rem 1.25rem;
-            background: white;
-            border-left: 4px solid var(--color-secondary);
-            border-bottom: 1px solid #f0f0f0;
-            transition: transform 0.2s ease, box-shadow 0.2s ease;
-            flex-wrap: wrap;
-        }
-
-        .cve-group-header.indirect + .cve-entry,
-        .cve-entry.indirect {
-            border-left-color: #4a6d93;
-        }
-
-        .cve-entry:last-child {
-            border-bottom: none;
-        }
-
-        .cve-entry:hover {
-            transform: translateX(4px);
-            box-shadow: 2px 4px 12px rgba(0,0,0,0.08);
-            z-index: 1;
-            position: relative;
-        }
-
-        .cve-id {
-            font-weight: 700;
-            color: var(--color-secondary);
-            text-decoration: none;
-            font-size: 0.92rem;
-            min-width: 165px;
-            letter-spacing: 0.02em;
-        }
-
-        .cve-id:hover {
-            color: var(--color-primary);
-            text-decoration: underline;
-        }
-
-        .cve-software {
-            flex: 1;
-            color: var(--color-text);
-            font-size: 0.92rem;
-            min-width: 140px;
-        }
-
-        .cve-desc {
-            width: 100%;
-            color: var(--color-text-light);
-            font-size: 0.88rem;
-            padding-top: 0.25rem;
-            font-style: italic;
-        }
-
-        .severity-badge {
-            display: inline-block;
-            padding: 0.2rem 0.65rem;
-            border-radius: 20px;
-            font-size: 0.78rem;
-            font-weight: 700;
-            white-space: nowrap;
-            color: #ffffff;
-        }
-
-        /* WCAG AA contrast ratios against white text: */
-        .severity-critical { background: #9b1c1c; }  /* ~7.5:1 */
-        .severity-high     { background: #7c2d12; }  /* ~8.2:1 */
-        .severity-medium   { background: #78350f; }  /* ~7.6:1 */
-        .severity-low      { background: #14532d; }  /* ~9.0:1 */
-
-        .cvd-badge {
-            display: inline-block;
-            background: #3b0764;   /* ~12:1 against white */
-            color: #ffffff;
-            padding: 0.2rem 0.65rem;
-            border-radius: 20px;
-            font-size: 0.78rem;
-            font-weight: 700;
-            white-space: nowrap;
-        }
-
-        /* Toggle button */
-        .cve-toggle-btn {
-            display: inline-flex;
-            align-items: center;
-            gap: 0.5rem;
-            margin-top: 1.5rem;
-            padding: 0.65rem 1.4rem;
-            background: var(--color-secondary);
-            color: #ffffff;
-            border: none;
-            border-radius: 4px;
-            font-family: 'Inter', sans-serif;
-            font-size: 0.95rem;
-            font-weight: 600;
-            cursor: pointer;
-            transition: background 0.2s ease;
-        }
-
-        .cve-toggle-btn:hover {
-            background: #004080;
-        }
-
-        .cve-toggle-btn:focus-visible {
-            outline: 3px solid var(--color-primary);
-            outline-offset: 3px;
-        }
-
-        .cve-toggle-icon {
-            display: inline-block;
-            transition: transform 0.3s ease;
-            flex-shrink: 0;
-        }
-
-        .cve-toggle-btn[aria-expanded="true"] .cve-toggle-icon {
-            transform: rotate(180deg);
-        }
-
-        .cve-note {
-            background: #f0f4f8;
-            border-left: 4px solid var(--color-secondary);
-            padding: 0.9rem 1.25rem;
-            color: var(--color-text-light);
-            font-size: 0.9rem;
-            font-style: italic;
-        }
-
-        .cve-stats-bar {
-            display: flex;
-            gap: 1.5rem;
-            flex-wrap: wrap;
-            margin-bottom: 2rem;
-            padding: 1.25rem 1.5rem;
-            background: var(--color-bg-alt);
-            border: 1px solid var(--color-border);
-            border-radius: 6px;
-        }
-
-        .cve-stat {
-            text-align: center;
-        }
-
-        .cve-stat-number {
-            font-family: 'Playfair Display', serif;
-            font-size: 2rem;
-            font-weight: 700;
-            color: var(--color-primary);
-            line-height: 1;
-        }
-
-        .cve-stat-label {
-            font-size: 0.82rem;
-            color: var(--color-text-light);
-            margin-top: 0.25rem;
-        }
-
-        .cve-stat-divider {
-            width: 1px;
-            background: var(--color-border);
-            align-self: stretch;
-        }
-    </style>
+    <meta name="color-scheme" content="light">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
     <a href="#main-content" class="skip-link">Skip to main content</a>
@@ -661,7 +28,8 @@
         </div>
     </nav>
 
-    <div class="hero">
+    <main id="main-content" tabindex="-1">
+    <header class="hero">
         <div class="container">
             <div class="hero-content">
                 <h1>Omar Haider Chowdhury</h1>
@@ -676,9 +44,7 @@
                 <img src="omar.png" alt="Portrait photo of Omar Chowdhury">
             </div>
         </div>
-    </div>
-
-    <main id="main-content">
+    </header>
     <section id="about">
         <div class="container">
             <h2>About Me</h2>
@@ -702,7 +68,7 @@
                 <li> Dean's Scholar Award, College of Liberal Arts and Sciences (CLAS), The University of Iowa, 2022</li>
                 <li><a href="https://www.sigsac.org/ccs/CCS2021/ccs-awards.html">Best Paper Award (Runner Up), ACM CCS 2021</a></li>
                 <li>Best Student Paper Award, ACNS 2020</li>
-                <li><a href="https://www.darpa.mil/sites/default/files/attachment/2025-10/darpa-yfa-recipients-2025.pdf">DARPA Young Faculty Award (YFA), 2019</a></li>
+                <li><a href="https://www.darpa.mil/sites/default/files/attachment/2025-10/darpa-yfa-recipients-2025.pdf">DARPA Young Faculty Award (YFA), 2019 (PDF)</a></li>
                 <li><a href="https://2019.dasconline.org/awards-winners.html">Best Paper Award (Cybersecurity and Software Track), IEEE DASC 2019</a></li>
                 <li><a href="https://www.acsac.org/archive/">Best Paper Award, ACSAC 2019</a></li>
                 <li><a href="https://www.ndss-symposium.org/ndss2019/">Distinguished Paper Award Honorable Mention, NDSS 2019</a></li>
@@ -735,97 +101,95 @@
 
             <div class="cve-stats-bar" role="region" aria-label="CVE summary statistics">
                 <div class="cve-stat">
-                    <div class="cve-stat-number" aria-hidden="true">39+</div>
+                    <div class="cve-stat-number">39+</div>
                     <div class="cve-stat-label">CVEs Discovered</div>
                 </div>
                 <div class="cve-stat-divider" role="separator" aria-hidden="true"></div>
                 <div class="cve-stat">
-                    <div class="cve-stat-number" aria-hidden="true">3</div>
+                    <div class="cve-stat-number">3</div>
                     <div class="cve-stat-label">GSMA Hall of Fame Inductions (CVDs)</div>
                 </div>
                 <div class="cve-stat-divider" role="separator" aria-hidden="true"></div>
                 <div class="cve-stat">
-                    <div class="cve-stat-number" aria-hidden="true">3</div>
+                    <div class="cve-stat-number">3</div>
                     <div class="cve-stat-label">Critical Severity Vulnerabilities</div>
                 </div>
                 <div class="cve-stat-divider" role="separator" aria-hidden="true"></div>
                 <div class="cve-stat">
-                    <div class="cve-stat-number" aria-hidden="true">13+</div>
+                    <div class="cve-stat-number">13+</div>
                     <div class="cve-stat-label">Affected Systems &amp; Libraries</div>
                 </div>
             </div>
 
-            <button
-                id="cve-toggle-btn"
-                class="cve-toggle-btn"
-                aria-expanded="false"
-                aria-controls="cve-detail-list">
-                <span class="cve-toggle-label">Show Details</span>
+            <details class="cve-disclosure">
+            <summary id="cve-toggle-btn" class="cve-toggle-btn">
+                <span class="cve-show-label">Show vulnerability details</span>
+                <span class="cve-hide-label">Hide vulnerability details</span>
                 <svg class="cve-toggle-icon" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" focusable="false">
                     <path d="M2 5l6 6 6-6" stroke="currentColor" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
                 </svg>
-            </button>
+            </summary>
 
-            <div id="cve-detail-list" hidden>
+            <div id="cve-detail-list">
 
                 <!-- 2017 -->
                 <div class="cve-group">
-                    <div class="cve-group-header">
+                    <h3 class="cve-group-header">
                         <span>SymCerts</span>
                         <span class="cve-group-paper-ref">IEEE S&amp;P 2017</span>
-                    </div>
+                    </h3>
                     <div class="cve-entry">
-                        <span class="cve-id" aria-label="CVE-2017-1000415 in MatrixSSL">CVE-2017-1000415</span>
+                        <span class="cve-id">CVE-2017-1000415</span>
                         <span class="cve-software">MatrixSSL</span>
-                        <span class="severity-badge severity-medium" aria-label="CVSS score 5.9, Medium severity">5.9 Medium</span>
+                        <span class="severity-badge severity-medium">5.9 Medium</span>
                     </div>
                     <div class="cve-entry">
-                        <span class="cve-id" aria-label="CVE-2017-1000416 in axTLS Embedded SSL">CVE-2017-1000416</span>
+                        <span class="cve-id">CVE-2017-1000416</span>
                         <span class="cve-software">axTLS Embedded SSL</span>
-                        <span class="severity-badge severity-medium" aria-label="CVSS score 5.3, Medium severity">5.3 Medium</span>
+                        <span class="severity-badge severity-medium">5.3 Medium</span>
                     </div>
                     <div class="cve-entry">
-                        <span class="cve-id" aria-label="CVE-2017-1000417 in MatrixSSL">CVE-2017-1000417</span>
+                        <span class="cve-id">CVE-2017-1000417</span>
                         <span class="cve-software">MatrixSSL</span>
-                        <span class="severity-badge severity-medium" aria-label="CVSS score 5.3, Medium severity">5.3 Medium</span>
+                        <span class="severity-badge severity-medium">5.3 Medium</span>
                     </div>
                 </div>
 
                 <!-- 2019 -->
                 <div class="cve-group">
-                    <div class="cve-group-header">
+                    <h3 class="cve-group-header">
                         <span>Bleichenbacher Signature Forgery (1st)</span>
                         <span class="cve-group-paper-ref">NDSS 2019</span>
-                    </div>
+                    </h3>
                     <div class="cve-entry">
-                        <span class="cve-id" aria-label="CVE-2018-15836 in Openswan">CVE-2018-15836</span>
+                        <span class="cve-id">CVE-2018-15836</span>
                         <span class="cve-software">Openswan</span>
-                        <span class="severity-badge severity-high" aria-label="CVSS score 7.5, High severity">7.5 High</span>
+                        <span class="severity-badge severity-high">7.5 High</span>
                     </div>
                     <div class="cve-entry">
-                        <span class="cve-id" aria-label="CVE-2018-16151 in strongSwan">CVE-2018-16151</span>
+                        <span class="cve-id">CVE-2018-16151</span>
                         <span class="cve-software">strongSwan</span>
-                        <span class="severity-badge severity-high" aria-label="CVSS score 7.5, High severity">7.5 High</span>
+                        <span class="severity-badge severity-high">7.5 High</span>
                     </div>
                     <div class="cve-entry">
-                        <span class="cve-id" aria-label="CVE-2018-16152 in strongSwan">CVE-2018-16152</span>
+                        <span class="cve-id">CVE-2018-16152</span>
                         <span class="cve-software">strongSwan</span>
-                        <span class="severity-badge severity-high" aria-label="CVSS score 7.5, High severity">7.5 High</span>
+                        <span class="severity-badge severity-high">7.5 High</span>
                     </div>
                     <div class="cve-entry">
-                        <span class="cve-id" aria-label="CVE-2018-16253 in axTLS Embedded SSL">CVE-2018-16253</span>
+                        <span class="cve-id">CVE-2018-16253</span>
                         <span class="cve-software">axTLS Embedded SSL</span>
-                        <span class="severity-badge severity-medium" aria-label="CVSS score 5.9, Medium severity">5.9 Medium</span>
+                        <span class="severity-badge severity-medium">5.9 Medium</span>
                     </div>
                     <div class="cve-entry">
-                        <span class="cve-id" aria-label="CVE-2018-16150 in axTLS Embedded SSL">CVE-2018-16150</span>
+                        <span class="cve-id">CVE-2018-16150</span>
                         <span class="cve-software">axTLS Embedded SSL</span>
-                        <span class="severity-badge severity-medium" aria-label="CVSS score 5.9, Medium severity">5.9 Medium</span>
+                        <span class="severity-badge severity-medium">5.9 Medium</span>
                     </div>
                     <div class="cve-entry">
-                        <span class="cve-id" aria-label="CVE-2018-16149 in axTLS Embedded SSL">CVE-2018-16149</span>
+                        <span class="cve-id">CVE-2018-16149</span>
                         <span class="cve-software">axTLS Embedded SSL</span>
-                        <span class="severity-badge severity-medium" aria-label="CVSS score 5.9, Medium severity">5.9 Medium</span>
+                        <span class="severity-badge severity-medium">5.9 Medium</span>
                     </div>
                 </div>
                 <div class="cve-note" role="note">
@@ -833,142 +197,142 @@
                 </div>
 
                 <div class="cve-group" style="margin-top: 1.5rem;">
-                    <div class="cve-group-header">
+                    <h3 class="cve-group-header">
                         <span>AT Command Interface — Bluetooth Vulnerabilities</span>
                         <span class="cve-group-paper-ref">ACSAC 2020</span>
-                    </div>
+                    </h3>
                     <div class="cve-entry">
-                        <span class="cve-id" aria-label="CVE-2019-16400 Denial of Service in Samsung devices">CVE-2019-16400</span>
+                        <span class="cve-id">CVE-2019-16400</span>
                         <span class="cve-software">Samsung Galaxy S8+, S3, Note 2</span>
-                        <span class="severity-badge severity-medium" aria-label="Denial of Service">Denial of Service</span>
+                        <span class="severity-badge severity-medium">Denial of Service</span>
                         <span class="cve-desc">Samsung phones accept AT commands over Bluetooth, enabling Denial of Service attacks.</span>
                     </div>
                     <div class="cve-entry">
-                        <span class="cve-id" aria-label="CVE-2019-16401 Privacy Leak in Samsung devices">CVE-2019-16401</span>
+                        <span class="cve-id">CVE-2019-16401</span>
                         <span class="cve-software">Samsung Galaxy S8+, S3, Note 2</span>
-                        <span class="severity-badge severity-high" aria-label="Privacy Leak">Privacy Leak</span>
+                        <span class="severity-badge severity-high">Privacy Leak</span>
                         <span class="cve-desc">Exposes sensitive information (IMSI, IMEI, call status, Internet service status) via AT commands over Bluetooth.</span>
                     </div>
                 </div>
 
                 <div class="cve-group">
-                    <div class="cve-group-header">
+                    <h3 class="cve-group-header">
                         <span>Cellular Network Vulnerabilities (4G LTE / 5G)</span>
                         <span class="cve-group-paper-ref">5GReasoner &amp; Related Work, 2019–2021</span>
-                    </div>
+                    </h3>
                     <div class="cve-entry">
-                        <span class="cve-id" aria-label="GSMA CVD-2018-0014">CVD-2018-0014</span>
+                        <span class="cve-id">CVD-2018-0014</span>
                         <span class="cve-software">4G &amp; 5G Networks — ToRPEDO, PIERCER, IMSI-Cracking</span>
-                        <span class="cvd-badge" aria-label="GSMA Mobile Security Hall of Fame inductee">GSMA Hall of Fame</span>
+                        <span class="cvd-badge">GSMA Hall of Fame</span>
                         <span class="cve-desc">Three vulnerabilities exploiting side-channel weaknesses in 4G and 5G paging protocols.</span>
                     </div>
                     <div class="cve-entry">
-                        <span class="cve-id" aria-label="GSMA CVD-2019-0029">CVD-2019-0029</span>
+                        <span class="cve-id">CVD-2019-0029</span>
                         <span class="cve-software">5G Networks — 11 New Vulnerabilities</span>
-                        <span class="cvd-badge" aria-label="GSMA Mobile Security Hall of Fame inductee">GSMA Hall of Fame</span>
+                        <span class="cvd-badge">GSMA Hall of Fame</span>
                         <span class="cve-desc">Uncovered using 5GReasoner, a formal verification framework for 5G protocol security.</span>
                     </div>
                     <div class="cve-entry">
-                        <span class="cve-id" aria-label="GSMA CVD-2021-0050">CVD-2021-0050</span>
+                        <span class="cve-id">CVD-2021-0050</span>
                         <span class="cve-software">4G &amp; 5G NAS Layer — Samsung &amp; MediaTek Modems</span>
-                        <span class="cvd-badge" aria-label="GSMA Mobile Security Hall of Fame inductee">GSMA Hall of Fame</span>
+                        <span class="cvd-badge">GSMA Hall of Fame</span>
                         <span class="cve-desc">Three NAS layer baseband vulnerabilities: CVE-2021-25471 (Samsung), CVE-2021-25480 (Samsung), CVE-2021-40148 (MediaTek).</span>
                     </div>
                 </div>
 
                 <!-- 2021 -->
                 <div class="cve-group">
-                    <div class="cve-group-header">
+                    <h3 class="cve-group-header">
                         <span>Wi-Fi Security</span>
                         <span class="cve-group-paper-ref">ACM CCS 2021</span>
-                    </div>
+                    </h3>
                     <div class="cve-entry">
-                        <span class="cve-id" aria-label="CVE-2020-27055 in Android">CVE-2020-27055</span>
+                        <span class="cve-id">CVE-2020-27055</span>
                         <span class="cve-software">Android</span>
-                        <span class="severity-badge severity-high" aria-label="CVSS score 7.5, High severity">7.5 High</span>
+                        <span class="severity-badge severity-high">7.5 High</span>
                     </div>
                     <div class="cve-entry">
-                        <span class="cve-id" aria-label="CVE-2021-21212 in Chrome OS">CVE-2021-21212</span>
+                        <span class="cve-id">CVE-2021-21212</span>
                         <span class="cve-software">Chrome OS</span>
-                        <span class="severity-badge severity-medium" aria-label="CVSS score 6.5, Medium severity">6.5 Medium</span>
+                        <span class="severity-badge severity-medium">6.5 Medium</span>
                     </div>
                     <div class="cve-entry">
-                        <span class="cve-id" aria-label="CVE-2021-37964 in Chrome OS">CVE-2021-37964</span>
+                        <span class="cve-id">CVE-2021-37964</span>
                         <span class="cve-software">Chrome OS</span>
-                        <span class="severity-badge severity-low" aria-label="CVSS score 3.3, Low severity">3.3 Low</span>
+                        <span class="severity-badge severity-low">3.3 Low</span>
                     </div>
                 </div>
 
                 <div class="cve-group">
-                    <div class="cve-group-header">
+                    <h3 class="cve-group-header">
                         <span>Morpheus — Bleichenbacher Signature Forgery (2nd)</span>
                         <span class="cve-group-paper-ref">ACM CCS 2021</span>
-                    </div>
+                    </h3>
                     <div class="cve-entry">
-                        <span class="cve-id" aria-label="CVE-2020-36315 in RELIC">CVE-2020-36315</span>
+                        <span class="cve-id">CVE-2020-36315</span>
                         <span class="cve-software">RELIC</span>
-                        <span class="severity-badge severity-medium" aria-label="CVSS score 5.3, Medium severity">5.3 Medium</span>
+                        <span class="severity-badge severity-medium">5.3 Medium</span>
                     </div>
                     <div class="cve-entry">
-                        <span class="cve-id" aria-label="CVE-2020-36316 in RELIC">CVE-2020-36316</span>
+                        <span class="cve-id">CVE-2020-36316</span>
                         <span class="cve-software">RELIC</span>
-                        <span class="severity-badge severity-medium" aria-label="CVSS score 5.5, Medium severity">5.5 Medium</span>
+                        <span class="severity-badge severity-medium">5.5 Medium</span>
                     </div>
                     <div class="cve-entry">
-                        <span class="cve-id" aria-label="CVE-2021-30004 in wpa_supplicant">CVE-2021-30004</span>
+                        <span class="cve-id">CVE-2021-30004</span>
                         <span class="cve-software">wpa_supplicant</span>
-                        <span class="severity-badge severity-medium" aria-label="CVSS score 5.3, Medium severity">5.3 Medium</span>
+                        <span class="severity-badge severity-medium">5.3 Medium</span>
                     </div>
                     <div class="cve-entry">
-                        <span class="cve-id" aria-label="CVE-2021-30130 in phpseclib">CVE-2021-30130</span>
+                        <span class="cve-id">CVE-2021-30130</span>
                         <span class="cve-software">phpseclib</span>
-                        <span class="severity-badge severity-high" aria-label="CVSS score 7.5, High severity">7.5 High</span>
+                        <span class="severity-badge severity-high">7.5 High</span>
                     </div>
                     <div class="cve-entry">
-                        <span class="cve-id" aria-label="CVE-2021-30246 in jsrsasign">CVE-2021-30246</span>
+                        <span class="cve-id">CVE-2021-30246</span>
                         <span class="cve-software">jsrsasign</span>
-                        <span class="severity-badge severity-critical" aria-label="CVSS score 9.1, Critical severity">9.1 Critical</span>
+                        <span class="severity-badge severity-critical">9.1 Critical</span>
                     </div>
                     <div class="cve-entry">
-                        <span class="cve-id" aria-label="CVE-2022-24771 in node-forge">CVE-2022-24771</span>
+                        <span class="cve-id">CVE-2022-24771</span>
                         <span class="cve-software">node-forge</span>
-                        <span class="severity-badge severity-medium" aria-label="CVSS score 7.5, Medium severity">7.5 Medium</span>
+                        <span class="severity-badge severity-medium">7.5 Medium</span>
                     </div>
                     <div class="cve-entry">
-                        <span class="cve-id" aria-label="CVE-2022-24772 in node-forge">CVE-2022-24772</span>
+                        <span class="cve-id">CVE-2022-24772</span>
                         <span class="cve-software">node-forge</span>
-                        <span class="severity-badge severity-medium" aria-label="CVSS score 7.5, Medium severity">7.5 Medium</span>
+                        <span class="severity-badge severity-medium">7.5 Medium</span>
                     </div>
                     <div class="cve-entry">
-                        <span class="cve-id" aria-label="CVE-2022-24773 in node-forge">CVE-2022-24773</span>
+                        <span class="cve-id">CVE-2022-24773</span>
                         <span class="cve-software">node-forge</span>
-                        <span class="severity-badge severity-medium" aria-label="CVSS score 5.3, Medium severity">5.3 Medium</span>
+                        <span class="severity-badge severity-medium">5.3 Medium</span>
                     </div>
                 </div>
 
                 <!-- 2025 -->
                 <div class="cve-group">
-                    <div class="cve-group-header">
+                    <h3 class="cve-group-header">
                         <span>Name Constraint &amp; Checking Vulnerabilities</span>
                         <span class="cve-group-paper-ref">FSE 2025</span>
-                    </div>
+                    </h3>
                     <div class="cve-entry">
-                        <span class="cve-id" aria-label="CVE-2023-52892 in phpseclib">CVE-2023-52892</span>
+                        <span class="cve-id">CVE-2023-52892</span>
                         <span class="cve-software">phpseclib</span>
-                        <span class="severity-badge severity-high" aria-label="CVSS score 7.5, High severity">7.5 High</span>
+                        <span class="severity-badge severity-high">7.5 High</span>
                     </div>
                     <div class="cve-entry">
-                        <span class="cve-id" aria-label="CVE-2024-5991 in wolfSSL">CVE-2024-5991</span>
+                        <span class="cve-id">CVE-2024-5991</span>
                         <span class="cve-software">wolfSSL</span>
-                        <span class="severity-badge severity-high" aria-label="CVSS score 7.5, High severity">7.5 High</span>
+                        <span class="severity-badge severity-high">7.5 High</span>
                     </div>
                 </div>
 
                 <div class="cve-group">
-                    <div class="cve-group-header">
+                    <h3 class="cve-group-header">
                         <span>Wi-Fi Security</span>
                         <span class="cve-group-paper-ref">IEEE S&P 2025</span>
-                    </div>
+                    </h3>
                     <div class="cve-entry">
                         <a class="cve-id" href="https://nvd.nist.gov/vuln/detail/CVE-2025-20664" target="_blank" rel="noopener noreferrer" aria-label="CVE-2025-20664 Wi-Fi vulnerability, opens NVD in new tab">CVE-2025-20664</a>
                         <span class="cve-software">MediaTek Wi-Fi Implementation</span>
@@ -977,119 +341,122 @@
 
                 <!-- 2026 -->
                 <div class="cve-group">
-                    <div class="cve-group-header">
+                    <h3 class="cve-group-header">
                         <span>5G Core Network Vulnerabilities &mdash; OpenAirInterface</span>
                         <span class="cve-group-paper-ref">2026</span>
-                    </div>
+                    </h3>
                     <div class="cve-entry">
                         <a class="cve-id" href="https://nvd.nist.gov/vuln/detail/CVE-2026-30079" target="_blank" rel="noopener noreferrer" aria-label="CVE-2026-30079 in OpenAirInterface AMF, opens NVD in new tab">CVE-2026-30079</a>
                         <span class="cve-software">OpenAirInterface v2.2.0 (AMF)</span>
-                        <span class="severity-badge severity-critical" aria-label="CVSS score 9.8, Critical severity">9.8 Critical</span>
+                        <span class="severity-badge severity-critical">9.8 Critical</span>
                         <span class="cve-desc">Out-of-sequence NAS messages cause incorrect state transition during UE registration, enabling authentication bypass.</span>
                     </div>
                     <div class="cve-entry">
                         <a class="cve-id" href="https://nvd.nist.gov/vuln/detail/CVE-2026-30080" target="_blank" rel="noopener noreferrer" aria-label="CVE-2026-30080 in OpenAirInterface, opens NVD in new tab">CVE-2026-30080</a>
                         <span class="cve-software">OpenAirInterface v2.2.0</span>
-                        <span class="severity-badge severity-high" aria-label="CVSS score 7.5, High severity">7.5 High</span>
+                        <span class="severity-badge severity-high">7.5 High</span>
                         <span class="cve-desc">Accepts Security Mode Complete messages without integrity protection, allowing downgrade to null integrity (IA0).</span>
                     </div>
                     <div class="cve-entry">
                         <a class="cve-id" href="https://nvd.nist.gov/vuln/detail/CVE-2026-30075" target="_blank" rel="noopener noreferrer" aria-label="CVE-2026-30075 in OpenAirInterface AUSF, opens NVD in new tab">CVE-2026-30075</a>
                         <span class="cve-software">OpenAirInterface v2.2.0 (AUSF)</span>
-                        <span class="severity-badge severity-high" aria-label="CVSS score 7.5, High severity">7.5 High</span>
+                        <span class="severity-badge severity-high">7.5 High</span>
                         <span class="cve-desc">Buffer overflow in AUSF when processing oversized NAS PDU responses during authentication.</span>
                     </div>
                     <div class="cve-entry">
                         <a class="cve-id" href="https://nvd.nist.gov/vuln/detail/CVE-2026-30077" target="_blank" rel="noopener noreferrer" aria-label="CVE-2026-30077 in OpenAirInterface AMF, opens NVD in new tab">CVE-2026-30077</a>
                         <span class="cve-software">OpenAirInterface v2.2.0 (AMF)</span>
-                        <span class="severity-badge severity-high" aria-label="CVSS score 7.5, High severity">7.5 High</span>
+                        <span class="severity-badge severity-high">7.5 High</span>
                         <span class="cve-desc">AMF crashes during message decoding failures on malformed inputs, causing denial of service.</span>
                     </div>
                     <div class="cve-entry">
                         <a class="cve-id" href="https://nvd.nist.gov/vuln/detail/CVE-2026-30078" target="_blank" rel="noopener noreferrer" aria-label="CVE-2026-30078 in OpenAirInterface OAI-CN5G-AMF, opens NVD in new tab">CVE-2026-30078</a>
                         <span class="cve-software">OpenAirInterface OAI-CN5G-AMF v2.2.0</span>
-                        <span class="severity-badge severity-high" aria-label="CVSS score 7.5, High severity">7.5 High</span>
+                        <span class="severity-badge severity-high">7.5 High</span>
                         <span class="cve-desc">AMF crashes on NGAP messages with invalid procedure codes or PDU types.</span>
                     </div>
                 </div>
 
                 <div class="cve-group">
-                    <div class="cve-group-header">
+                    <h3 class="cve-group-header">
                         <span>5G Core Network Vulnerabilities &mdash; Free5GC</span>
                         <span class="cve-group-paper-ref">2026</span>
-                    </div>
+                    </h3>
                     <div class="cve-entry">
                         <a class="cve-id" href="https://nvd.nist.gov/vuln/detail/CVE-2026-4531" target="_blank" rel="noopener noreferrer" aria-label="CVE-2026-4531 in Free5GC AMF, opens NVD in new tab">CVE-2026-4531</a>
                         <span class="cve-software">Free5GC 4.1.0 (AMF)</span>
-                        <span class="severity-badge severity-medium" aria-label="CVSS score 5.3, Medium severity">5.3 Medium</span>
+                        <span class="severity-badge severity-medium">5.3 Medium</span>
                         <span class="cve-desc">Denial of service in AMF's HandleRegistrationComplete via resource mismanagement.</span>
                     </div>
                     <div class="cve-entry">
                         <a class="cve-id" href="https://nvd.nist.gov/vuln/detail/CVE-2026-5661" target="_blank" rel="noopener noreferrer" aria-label="CVE-2026-5661 in Free5GC, opens NVD in new tab">CVE-2026-5661</a>
                         <span class="cve-software">Free5GC 4.2.0</span>
-                        <span class="severity-badge severity-medium" aria-label="CVSS score 5.3, Medium severity">5.3 Medium</span>
+                        <span class="severity-badge severity-medium">5.3 Medium</span>
                         <span class="cve-desc">Unauthenticated remote denial of service in the NGSetupRequest handler.</span>
                     </div>
                     <div class="cve-entry">
                         <a class="cve-id" href="https://nvd.nist.gov/vuln/detail/CVE-2026-5360" target="_blank" rel="noopener noreferrer" aria-label="CVE-2026-5360 in Free5GC aper, opens NVD in new tab">CVE-2026-5360</a>
                         <span class="cve-software">Free5GC 4.2.0 (aper)</span>
-                        <span class="severity-badge severity-low" aria-label="CVSS score 3.7, Low severity">3.7 Low</span>
+                        <span class="severity-badge severity-low">3.7 Low</span>
                         <span class="cve-desc">Remotely exploitable type confusion in the aper component.</span>
                     </div>
                 </div>
 
                 <div class="cve-group">
-                    <div class="cve-group-header">
+                    <h3 class="cve-group-header">
                         <span>5G Core Network Vulnerabilities &mdash; OMEC AMF</span>
                         <span class="cve-group-paper-ref">2026</span>
-                    </div>
+                    </h3>
                     <div class="cve-entry">
                         <a class="cve-id" href="https://nvd.nist.gov/vuln/detail/CVE-2026-8349" target="_blank" rel="noopener noreferrer" aria-label="CVE-2026-8349 in omec-project AMF, opens NVD in new tab">CVE-2026-8349</a>
                         <span class="cve-software">omec-project amf &le; 2.1.1</span>
-                        <span class="severity-badge severity-medium" aria-label="CVSS score 4.3, Medium severity">4.3 Medium</span>
+                        <span class="severity-badge severity-medium">4.3 Medium</span>
                         <span class="cve-desc">Authenticated remote memory corruption in the NGAP Message Handler.</span>
                     </div>
                     <div class="cve-entry">
                         <a class="cve-id" href="https://nvd.nist.gov/vuln/detail/CVE-2026-8779" target="_blank" rel="noopener noreferrer" aria-label="CVE-2026-8779 in omec-project AMF, opens NVD in new tab">CVE-2026-8779</a>
                         <span class="cve-software">omec-project amf &le; 2.1.3-dev</span>
-                        <span class="severity-badge severity-medium" aria-label="CVSS score 4.3, Medium severity">4.3 Medium</span>
+                        <span class="severity-badge severity-medium">4.3 Medium</span>
                         <span class="cve-desc">Memory corruption in NGSetupRequest via crafted InformationElement.</span>
                     </div>
                     <div class="cve-entry">
                         <a class="cve-id" href="https://nvd.nist.gov/vuln/detail/CVE-2026-8780" target="_blank" rel="noopener noreferrer" aria-label="CVE-2026-8780 in omec-project AMF, opens NVD in new tab">CVE-2026-8780</a>
                         <span class="cve-software">omec-project amf &le; 2.1.3-dev</span>
-                        <span class="severity-badge severity-medium" aria-label="CVSS score 4.3, Medium severity">4.3 Medium</span>
+                        <span class="severity-badge severity-medium">4.3 Medium</span>
                         <span class="cve-desc">Memory corruption in the NGAP Message Handler dispatcher (ngap/dispatcher.go).</span>
                     </div>
                     <div class="cve-entry">
                         <a class="cve-id" href="https://nvd.nist.gov/vuln/detail/CVE-2026-8781" target="_blank" rel="noopener noreferrer" aria-label="CVE-2026-8781 in omec-project AMF, opens NVD in new tab">CVE-2026-8781</a>
                         <span class="cve-software">omec-project amf &le; 2.1.3-dev</span>
-                        <span class="severity-badge severity-medium" aria-label="CVSS score 4.3, Medium severity">4.3 Medium</span>
+                        <span class="severity-badge severity-medium">4.3 Medium</span>
                         <span class="cve-desc">Null pointer dereference in RANConfiguration (ngap/handler.go); fixed in 2.2.0.</span>
                     </div>
                     <div class="cve-entry">
                         <a class="cve-id" href="https://nvd.nist.gov/vuln/detail/CVE-2026-8782" target="_blank" rel="noopener noreferrer" aria-label="CVE-2026-8782 in omec-project AMF, opens NVD in new tab">CVE-2026-8782</a>
                         <span class="cve-software">omec-project amf &le; 2.1.3-dev</span>
-                        <span class="severity-badge severity-medium" aria-label="CVSS score 4.3, Medium severity">4.3 Medium</span>
+                        <span class="severity-badge severity-medium">4.3 Medium</span>
                         <span class="cve-desc">Null pointer dereference in the NGAP Message Handler (ngap/handler.go).</span>
                     </div>
                     <div class="cve-entry">
                         <a class="cve-id" href="https://nvd.nist.gov/vuln/detail/CVE-2026-8783" target="_blank" rel="noopener noreferrer" aria-label="CVE-2026-8783 in omec-project AMF, opens NVD in new tab">CVE-2026-8783</a>
                         <span class="cve-software">omec-project amf &le; 2.1.3-dev</span>
-                        <span class="severity-badge severity-medium" aria-label="CVSS score 4.3, Medium severity">4.3 Medium</span>
+                        <span class="severity-badge severity-medium">4.3 Medium</span>
                         <span class="cve-desc">Null pointer dereference in UERadioCapabilityCheckResponse (ngap/dispatcher.go).</span>
                     </div>
                 </div>
 
             </div><!-- end #cve-detail-list -->
+            </details>
         </div>
     </section>
 
     <section id="publications">
         <div class="container">
             <h2>Publications</h2>
+            <p id="publications-status" class="visually-hidden" role="status"></p>
             <div id="publications-container">
-                <div class="loading" style="text-align: center; padding: 2rem; color: #666;">Loading publications...</div>
+                <p class="loading">Loading publications…</p>
+                <noscript><p>JavaScript is required to display the publication list. <a href="omar.bib">Download the full bibliography (BibTeX)</a>.</p></noscript>
             </div>
         </div>
     </section>
@@ -1111,7 +478,7 @@
                     <div class="student-status">PhD Student</div>
                 </div>
                 <div class="student-card">
-                    <div class="student-photo"><img src="figs/tasnim.jpeg" alt="Headshot of Tasnim Alam"></div>
+                    <div class="student-photo"><img src="figs/tasnim.jpeg" alt="Headshot of G M Tasnim Alam"></div>
                     <div class="student-name">G M Tasnim Alam</div>
                     <div class="student-status">PhD Student</div>
                 </div>
@@ -1141,7 +508,7 @@
             <h3>Alumni (PhD Students and Postdocs)</h3>
             <div class="students-grid">
                 <div class="student-card">
-                    <div class="student-photo"><img src="figs/daniyal.jpeg" alt="Headshot of Daniyal Priwani"></div>
+                    <div class="student-photo"><img src="figs/daniyal.jpeg" alt="Headshot of Daniyal Pirwani"></div>
                     <div class="student-name"><a href="https://www.linkedin.com/in/mdar96/">Dr. Daniyal Pirwani</a></div>
                     <div class="student-status">PhD <br> Applied Scientist II at <b>AWS</b></div>
                 </div>
@@ -1185,35 +552,35 @@
             <h3>Courses Taught</h3>
             <ul class="teaching-list">
                 <li>
-                    <a href="#">Undergraduate:Computer Security Fundamentals (CSE 331)</a>
+                    <span class="course-title">Undergraduate:Computer Security Fundamentals (CSE 331)</span>
                     <div class="term">Stony Brook University - Spring 2026</div>
                 </li>
                 <li>
-                    <a href="#">Graduate: Network Security (CSE 508)</a>
+                    <span class="course-title">Graduate: Network Security (CSE 508)</span>
                     <div class="term">Stony Brook University - Spring 2026</div>
                 </li>
                 <li>
-                    <a href="#">Graduate: Network Security (CSE 508)</a>
+                    <span class="course-title">Graduate: Network Security (CSE 508)</span>
                     <div class="term">Stony Brook University - Spring 2025</div>
                 </li>
                 <li>
-                    <a href="#">Undergraduate:Computer Security Fundamentals (CSE 331)</a>
+                    <span class="course-title">Undergraduate:Computer Security Fundamentals (CSE 331)</span>
                     <div class="term">Stony Brook University - Fall 2023</div>
                 </li>
                 <li>
-                    <a href="#">Topics in Computer Science: High-Assurance Software Design and Implementation</a>
+                    <span class="course-title">Topics in Computer Science: High-Assurance Software Design and Implementation</span>
                     <div class="term">Stony Brook University - Spring 2023</div>
                 </li>
                 <li>
-                    <a href="#">Topics in Computer Science II: A Principled Approach to Security and Privacy</a>
+                    <span class="course-title">Topics in Computer Science II: A Principled Approach to Security and Privacy</span>
                     <div class="term">The University of Iowa - Fall 2018, Spring 2021, Fall 2021</div>
                 </li>
                 <li>
-                    <a href="#">Computer Security</a>
+                    <span class="course-title">Computer Security</span>
                     <div class="term">The University of Iowa - Spring 2017, Spring 2018, Spring 2020, Spring 2021</div>
                 </li>
                 <li>
-                    <a href="#">Operating Systems</a>
+                    <span class="course-title">Operating Systems</span>
                     <div class="term">The University of Iowa - Fall 2016, Fall 2017, Spring 2019</div>
                 </li>
             </ul>
@@ -1226,24 +593,15 @@
         <p>Copyright 2025 | All Rights Reserved - Omar Haider Chowdhury</p>
     </footer>
 
-    <script>
-        (function () {
-            var btn    = document.getElementById('cve-toggle-btn');
-            var detail = document.getElementById('cve-detail-list');
-            var label  = btn ? btn.querySelector('.cve-toggle-label') : null;
-            if (!btn || !detail || !label) return;
-
-            btn.addEventListener('click', function () {
-                var isExpanded = btn.getAttribute('aria-expanded') === 'true';
-                btn.setAttribute('aria-expanded', String(!isExpanded));
-                detail.hidden = isExpanded;
-                label.textContent = isExpanded ? 'Show Details' : 'Hide Details';
-            });
-        })();
-    </script>
-
     <script src="https://cdn.jsdelivr.net/npm/bibtex-parse-js@0.0.24/bibtexParse.min.js"></script>
     <script>
+        // Escape bibliography text before inserting it into HTML or attributes.
+        function escapeHTML(value) {
+            return String(value).replace(/[&<>"']/g, character => ({
+                '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+            }[character]));
+        }
+
         // Publications section integration
         function normalizeAuthorName(name) {
             name = name.trim();
@@ -1261,7 +619,7 @@
             if (!names) return 'Unknown Authors';
             
             const authorList = names.split(/\s+and\s+/i);
-            const normalizedAuthors = authorList.map(name => normalizeAuthorName(name));
+            const normalizedAuthors = authorList.map(name => escapeHTML(normalizeAuthorName(name)));
             
             if (!authors && editors) {
                 return "<b><em>Editors:</em></b> " + normalizedAuthors.join(', ');
@@ -1321,7 +679,7 @@
             const container = document.getElementById('publications-container');
             
             if (entries.length === 0) {
-                container.innerHTML = '<div style="text-align:center;padding:2rem;color:#666;">No publications found in the BibTeX file</div>';
+                container.innerHTML = '<p class="loading" role="status">No publications found in the BibTeX file.</p>';
                 return;
             }
 
@@ -1330,8 +688,8 @@
 
             sortedYears.forEach(year => {
                 html += `
-                    <div style="margin-bottom: 3rem;">
-                        <h3 style="font-size: 1.8rem; color: var(--color-primary); margin-bottom: 1.5rem;">${year}</h3>
+                    <div class="publication-year">
+                        <h3 class="year-heading">${escapeHTML(year)}</h3>
                         ${grouped[year].map(entry => {
                             const title = getField(entry, 'title');
                             const author = getField(entry, 'author');
@@ -1347,27 +705,27 @@
                             if (areas) {
                                 const areasList = areas.split(',').map(a => a.trim()).filter(a => a);
                                 areasBadges = areasList.map(area => 
-                                    `<span style="display: inline-block; background: #e3f2fd; color: #1565c0; padding: 0.25rem 0.6rem; border-radius: 4px; font-size: 0.85rem; margin-right: 0.5rem; margin-top: 0.5rem; font-family: 'Inter', sans-serif;">${area}</span>`
+                                    `<span class="area-badge">${escapeHTML(area)}</span>`
                                 ).join('');
                             }
                             
                             // Check for award and render award name
                             const hasAward = award && award.toLowerCase() !== 'no' && award.toLowerCase() !== 'false' && award.trim() !== '';
                             const awardBadge = hasAward ? 
-                                `<span style="display: inline-block; background: linear-gradient(135deg, #ffd700 0%, #ffed4e 100%); color: #8b6914; padding: 0.4rem 0.8rem; border-radius: 4px; font-size: 0.85rem; font-weight: 600; margin-right: 0.5rem; margin-top: 0.5rem; border: 1px solid #e6c200; box-shadow: 0 2px 4px rgba(255, 215, 0, 0.3);">🏆 ${award}</span>` : '';
+                                `<span class="award-badge">${escapeHTML(award)}</span>` : '';
                             
                             // PDF link
                             const pdfLink = pdf ? 
-                                `<a href="${pdf}" target="_blank" rel="noopener noreferrer" style="display: inline-block; background: var(--color-primary); color: white; padding: 0.4rem 0.8rem; border-radius: 4px; font-size: 0.85rem; font-weight: 500; margin-right: 0.5rem; margin-top: 0.5rem; text-decoration: none; transition: background 0.3s ease;" onmouseover="this.style.background='#cc0000'" onmouseout="this.style.background='var(--color-primary)'">📄 PDF</a>` : '';
+                                `<a class="pdf-link" href="${escapeHTML(pdf)}" target="_blank" rel="noopener noreferrer" aria-label="PDF: ${escapeHTML(title || 'Untitled')} (opens in a new tab)">PDF <span aria-hidden="true">↗</span></a>` : '';
                             
                             return `
-                            <div style="background: white; padding: 1.5rem; margin-bottom: 1.5rem; border-left: 4px solid ${hasAward ? '#ffd700' : 'var(--color-secondary)'}; box-shadow: 0 2px 8px rgba(0,0,0,0.05); transition: all 0.3s ease;">
-                                <div style="font-size: 1.1rem; font-weight: 600; margin-bottom: 0.5rem; line-height: 1.4; color: var(--color-text);">${title || 'Untitled'}</div>
-                                <div style="color: var(--color-text-light); margin-bottom: 0.5rem;">${formatAuthors(author, editor)}</div>
-                                ${booktitle ? `<div style="font-style: italic; color: var(--color-text-light);">${booktitle}</div>` : ''}
-                                ${journal ? `<div style="font-style: italic; color: var(--color-text-light);">${journal}</div>` : ''}
-                                ${(awardBadge || areasBadges || pdfLink) ? `<div style="margin-top: 0.75rem; display: flex; flex-wrap: wrap; align-items: center;">${awardBadge}${pdfLink}${areasBadges}</div>` : ''}
-                            </div>
+                            <article class="publication">
+                                <h4 class="publication-title">${escapeHTML(title || 'Untitled')}</h4>
+                                <div class="publication-authors">${formatAuthors(author, editor)}</div>
+                                ${booktitle ? `<div class="publication-venue">${escapeHTML(booktitle)}</div>` : ''}
+                                ${journal ? `<div class="publication-venue">${escapeHTML(journal)}</div>` : ''}
+                                ${(awardBadge || areasBadges || pdfLink) ? `<div class="publication-meta">${awardBadge}${pdfLink}${areasBadges}</div>` : ''}
+                            </article>
                         `}).join('')}
                     </div>
                 `;
@@ -1377,6 +735,10 @@
         }
 
         async function loadPublications() {
+            const container = document.getElementById('publications-container');
+            const status = document.getElementById('publications-status');
+            container.setAttribute('aria-busy', 'true');
+            status.textContent = 'Loading publications.';
             try {
                 const cacheBuster = new Date().getTime();
                 const response = await fetch(`omar.bib?v=${cacheBuster}`);
@@ -1388,15 +750,19 @@
                 try {
                     const parsed = bibtexParse.toJSON(bibtexContent);
                     renderPublications(parsed);
+                    status.textContent = `${parsed.length} publications loaded.`;
                 } catch (parseError) {
                     console.error('Parse error:', parseError);
                     document.getElementById('publications-container').innerHTML = 
-                        `<div style="background: #ffe5e5; border-left: 4px solid #c85a3f; padding: 1.5rem; color: #8b3a2b;">Error parsing omar.bib: ${parseError.message}<br>Check the console for details.</div>`;
+                        '<p class="publication-error" role="alert">The publication list could not be loaded. <a href="omar.bib">Download the full bibliography (BibTeX)</a> or reload this page.</p>';
                 }
             } catch (error) {
                 console.error('Fetch error:', error);
                 document.getElementById('publications-container').innerHTML = 
-                    `<div style="background: #ffe5e5; border-left: 4px solid #c85a3f; padding: 1.5rem; color: #8b3a2b;">Error loading omar.bib: ${error.message}<br>Make sure omar.bib is in the same folder as this HTML file.</div>`;
+                    '<p class="publication-error" role="alert">The publication list could not be loaded. <a href="omar.bib">Download the full bibliography (BibTeX)</a> or reload this page.</p>';
+            } finally {
+                container.setAttribute('aria-busy', 'false');
+                if (container.querySelector('.publication-error')) status.textContent = '';
             }
         }
 
@@ -1411,7 +777,6 @@
             
             sections.forEach(section => {
                 const sectionTop = section.offsetTop;
-                const sectionHeight = section.clientHeight;
                 if (pageYOffset >= (sectionTop - 100)) {
                     current = section.getAttribute('id');
                 }
@@ -1419,8 +784,10 @@
 
             navLinks.forEach(link => {
                 link.classList.remove('active');
+                link.removeAttribute('aria-current');
                 if (link.getAttribute('href') === `#${current}`) {
                     link.classList.add('active');
+                    link.setAttribute('aria-current', 'location');
                 }
             });
         });
