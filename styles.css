@@ -1,4 +1,4 @@
-/* Typography and palette inspired by reflex-prover.github.io.
+/* 
    Muted text is darker than the reference to maintain WCAG AA contrast. */
 :root {
     --color-primary: #a3421d;
